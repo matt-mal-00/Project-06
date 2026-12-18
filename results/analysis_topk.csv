@@ -1,0 +1,7 @@
+Queue,K,Model,Fake_found,Precision_pct,Recall_pct
+top 5%,2686,TF-IDF + LR,832,30.98,15.16
+top 5%,2686,DistilBERT,955,35.55,17.4
+top 5%,2686,RoBERTa,1018,37.9,18.55
+top 10%,5372,TF-IDF + LR,1452,27.03,26.46
+top 10%,5372,DistilBERT,1599,29.77,29.14
+top 10%,5372,RoBERTa,1668,31.05,30.4

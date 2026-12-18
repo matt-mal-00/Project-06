@@ -1,0 +1,10 @@
+Quantity,Count,Pct_of_fake
+fake reviews in test set,5487,100.0
+caught by all three,2522,45.96
+missed by all three,1119,20.39
+"DistilBERT catches, TF-IDF+LR misses",1122,20.45
+"TF-IDF+LR catches, DistilBERT misses",306,5.58
+"RoBERTa catches, TF-IDF+LR misses",865,15.76
+"TF-IDF+LR catches, RoBERTa misses",512,9.33
+"RoBERTa catches, DistilBERT misses",212,3.86
+"DistilBERT catches, RoBERTa misses",675,12.3

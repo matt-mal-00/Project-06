@@ -1,0 +1,17 @@
+# Environment used for the study: Google Colab, Tesla T4 GPU runtime
+# (2 vCPU Intel Xeon @ 2.0-2.2 GHz depending on the session, 13.6 GB RAM), Python 3.13.
+# Versions were printed by notebook cell "SEL 0b" in that runtime.
+scikit-learn==1.6.1
+transformers==5.24.1
+torch==2.14.1          # CUDA 13.0 build on the T4 runtime (2.14.1+cu130)
+datasets==5.0.1
+accelerate==1.16.0
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+matplotlib==3.10.0
+seaborn==0.13.2
+joblib==1.6.0
+psutil==5.9.5
+kaggle==2.0.2          # only needed to download the dataset through the Kaggle API
+# Note: the first notebook cell also pip-installs `evaluate`, but it is never imported, so it is not required.

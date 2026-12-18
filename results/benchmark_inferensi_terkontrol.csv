@@ -1,0 +1,4 @@
+Model,Inf_sec_median,Inf_sec_min,Inf_sec_max,Throughput_median,Tokenization_sec,Throughput_incl_tokenization,Inf_Peak_VRAM_MB
+DistilBERT,48.87,44.6,51.09,1099.3,22.92,748.3,528.6
+RoBERTa,107.21,99.18,108.48,501.1,19.88,422.7,857.8
+TFIDF_LR,11.17,9.69,11.37,4809.9,0.0,4809.9,0.0

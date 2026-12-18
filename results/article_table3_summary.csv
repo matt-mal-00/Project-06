@@ -1,0 +1,17 @@
+Metric,Source,TFIDF_LR,DistilBERT,RoBERTa
+Trainable parameters (M),metrics.json,0.05,66.96,124.65
+Training time (min),initial session,2.56,44.55,86.81
+Training peak VRAM (MB),initial session,0.0,1974.0,3756.4
+Accuracy (%),metrics.json (RoBERTa = retrained run),72.3,63.93,71.97
+"Precision (Fake, %)",metrics.json (RoBERTa = retrained run),19.93,18.07,21.0
+"Recall (Fake, %)",metrics.json (RoBERTa = retrained run),56.73,71.61,63.17
+"F1-Score (Fake, %)",metrics.json (RoBERTa = retrained run),29.49,28.85,31.52
+Macro F1-Score (%),metrics.json (RoBERTa = retrained run),56.13,52.35,56.95
+ROC-AUC,metrics.json (RoBERTa = retrained run),0.7245,0.739,0.7467
+PR-AUC,metrics.json (RoBERTa = retrained run),0.2282,0.2645,0.2717
+MCC,metrics.json (RoBERTa = retrained run),0.2054,0.2139,0.2372
+Test inference time (s),benchmark (median of 3),11.17,48.87,107.21
+"Latency per 1,000 reviews (s)",derived from median throughput,0.208,0.91,1.996
+Throughput (reviews/s),benchmark (median of 3),4809.9,1099.3,501.1
+Throughput incl. tokenization (reviews/s),benchmark,4809.9,748.3,422.7
+Inference peak VRAM (MB),benchmark (fresh model),0.0,528.6,857.8

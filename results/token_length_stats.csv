@@ -1,0 +1,3 @@
+Tokenizer,Mean,Median,P90,P95,P99,pct_gt128_all,pct_gt128_fake,pct_gt128_genuine
+DistilBERT,155.1,115,323,422,691,45.0,28.6,46.9
+RoBERTa,154.3,114,322,422,691,44.7,28.6,46.5

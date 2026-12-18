@@ -1,0 +1,19 @@
+{
+  "Model": "TFIDF_LR",
+  "Backbone": "tfidf-50k-ngram(1,2)+logreg",
+  "Params_M": 0.05,
+  "Train_Time_Min": 2.85,
+  "Train_Peak_VRAM_MB": 0.0,
+  "Accuracy": 72.3,
+  "Precision": 19.93,
+  "Recall": 56.73,
+  "F1_Score": 29.49,
+  "Macro_F1": 56.13,
+  "ROC_AUC": 0.7245,
+  "PR_AUC": 0.2282,
+  "MCC": 0.2054,
+  "Test_Inf_Total_Sec": 10.86,
+  "Latency_per_1K_Sec": 0.2022,
+  "Throughput_Rows_Sec": 4945.9,
+  "Inf_Peak_VRAM_MB": 0.0
+}
